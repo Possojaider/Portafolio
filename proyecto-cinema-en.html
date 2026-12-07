@@ -1,0 +1,263 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#101513" />
+    <meta
+      name="description"
+      content="Jaider Posso’s full-stack portfolio: projects, architecture, education and contact."
+    />
+    <meta property="og:title" content="JP Cinema | Jaider Posso" />
+    <meta
+      property="og:description"
+      content="Jaider Posso’s full-stack portfolio: projects, architecture, education and contact."
+    />
+    <meta
+      property="og:image"
+      content="https://jaider-posso-portafolio.tealterrapin8.chatgpt.site/assets/jaider-posso.jpeg"
+    />
+    <meta property="og:type" content="website" />
+    <link
+      rel="canonical"
+      href="https://jaider-posso-portafolio.tealterrapin8.chatgpt.site/proyecto-cinema-en.html"
+    />
+    <link
+      rel="alternate"
+      hreflang="es"
+      href="https://jaider-posso-portafolio.tealterrapin8.chatgpt.site/proyecto-cinema.html"
+    />
+    <link
+      rel="alternate"
+      hreflang="en"
+      href="https://jaider-posso-portafolio.tealterrapin8.chatgpt.site/proyecto-cinema-en.html"
+    />
+    <title>JP Cinema | Jaider Posso</title>
+    <link rel="icon" href="assets/favicon.svg" />
+    <link rel="stylesheet" href="style.css" />
+    <script src="app.js" defer></script>
+  </head>
+  <body class="case-page">
+    <a class="skip" href="#contenido">Skip to content</a>
+    <header>
+      <a class="brand" href="index-en.html" aria-label="Jaider Posso"
+        >jp<span>.</span></a
+      ><button class="menu" aria-expanded="false" aria-controls="nav">
+        Menu
+      </button>
+      <nav id="nav" aria-label="Main">
+        <a href="proyectos-en.html">View projects</a
+        ><a href="index-en.html#perfil">About me</a
+        ><a href="index-en.html#tecnologias">Technologies</a
+        ><a class="nav-contact" href="index-en.html#contacto">Let’s talk</a
+        ><a
+          class="language-switch"
+          href="proyecto-cinema.html"
+          lang="es"
+          hreflang="es"
+          aria-label="Leer en español"
+          >ES</a
+        >
+      </nav>
+    </header>
+    <main id="contenido">
+      <div class="wrap case-layout">
+        <section class="case-intro">
+          <a class="text-link" href="proyectos-en.html">View projects</a>
+          <p class="eyebrow">Case study · Web experience · Cinema</p>
+          <h1>JP Cinema<span>.</span></h1>
+          <p class="case-lead">
+            Movie listings, showtimes and seat selection using movie information
+            from TMDB.
+          </p>
+          <div class="tags">
+            <span>HTML</span><span>CSS</span><span>JavaScript</span
+            ><span>Fetch API</span><span>TMDB</span><span>JSON Server</span>
+          </div>
+          <p class="case-context">Academic project · Cinema platform</p>
+          <div class="actions">
+            <a
+              class="button primary"
+              href="https://github.com/Possojaider/Cine"
+              target="_blank"
+              rel="noopener noreferrer"
+              >View source</a
+            ><a class="button secondary" href="#recorrido"
+              >Visual walkthrough</a
+            >
+          </div>
+        </section>
+        <section id="recorrido" class="case-section">
+          <p class="eyebrow">THE PROJECT IN DETAIL</p>
+          <h2>Visual walkthrough</h2>
+          <p>
+            Real screenshots of JP Cinema running locally. Content and data
+            belong to the academic project; this is not a live session.
+          </p>
+          <figure class="walkthrough">
+            <a
+              id="gallery-open"
+              href="assets/cinema-inicio.jpg"
+              target="_blank"
+              aria-label="Enlarge image"
+              ><img
+                id="gallery-main"
+                src="assets/cinema-inicio.jpg"
+                alt="Home: identity and access to movie listings."
+            /></a>
+            <figcaption id="gallery-caption" aria-live="polite">
+              Home: identity and access to movie listings.
+            </figcaption>
+          </figure>
+          <div class="gallery-controls">
+            <button class="button secondary" id="gallery-prev">Previous</button
+            ><span id="gallery-position" aria-live="polite">1 / 3</span
+            ><button class="button secondary" id="gallery-next">Next</button>
+          </div>
+          <div class="gallery-thumbs">
+            <button
+              data-gallery-src="assets/cinema-inicio.jpg"
+              data-gallery-caption="Home: identity and access to movie listings."
+              aria-pressed="true"
+            >
+              <img src="assets/cinema-inicio.jpg" alt="" loading="lazy" /><span
+                >Home: identity and access to movie listings.</span
+              ></button
+            ><button
+              data-gallery-src="assets/cinema-cartelera.jpg"
+              data-gallery-caption="Listings: movies and genre filters."
+              aria-pressed="false"
+            >
+              <img
+                src="assets/cinema-cartelera.jpg"
+                alt=""
+                loading="lazy"
+              /><span>Listings: movies and genre filters.</span></button
+            ><button
+              data-gallery-src="assets/cinema-salas.jpg"
+              data-gallery-caption="Rooms: presentation of the cinema experiences."
+              aria-pressed="false"
+            >
+              <img src="assets/cinema-salas.jpg" alt="" loading="lazy" /><span
+                >Rooms: presentation of the cinema experiences.</span
+              >
+            </button>
+          </div>
+          <div class="video-block">
+            <h3>A 15-second visual overview</h3>
+            <p>A short, silent video of the three screens above.</p>
+            <video
+              controls
+              playsinline
+              preload="none"
+              poster="assets/cinema-inicio.jpg"
+              aria-label="Visual walkthrough"
+            >
+              <source src="assets/cinema-resumen.mp4" type="video/mp4" />
+              Your browser does not support video.</video
+            ><a class="text-link" href="assets/cinema-resumen.mp4" download
+              >Download video</a
+            >
+          </div>
+        </section>
+        <section class="case-section narrative-grid">
+          <div>
+            <p class="eyebrow">THE CONTEXT</p>
+            <h2>The problem</h2>
+            <p>
+              Finding a movie and choosing a screening are part of one
+              experience. The challenge is connecting external movie data with
+              local schedules and availability.
+            </p>
+          </div>
+          <div>
+            <p class="eyebrow">THE IMPLEMENTATION</p>
+            <h2>Solution and scope</h2>
+            <p>
+              JavaScript and Fetch API integrate TMDB with showtime and booking
+              data from JSON Server. The interface guides movie, screening and
+              seat selection.
+            </p>
+            <p class="scope-note">
+              Presented development scope: web interface, API integration and an
+              academic booking flow.
+            </p>
+          </div>
+        </section>
+        <section class="case-section">
+          <h2>What it includes</h2>
+          <ul class="feature-list">
+            <li>Movie listings, search, details, cast and trailers.</li>
+            <li>Screenings, rooms, schedules and prices.</li>
+            <li>Visual seating map with multiple selection.</li>
+            <li>Booking history with a local fallback.</li>
+          </ul>
+        </section>
+        <section class="case-section">
+          <p class="eyebrow">Technical decisions</p>
+          <h2>How it is built</h2>
+          <ol class="architecture-flow" aria-label="How it is built">
+            <li>HTML + CSS · Interface</li>
+            <li>JavaScript · Interaction</li>
+            <li>Fetch API · Integration</li>
+            <li>TMDB · Movies</li>
+            <li>JSON Server · Bookings</li>
+          </ol>
+          <p>
+            TMDB supplies movie information; local screenings and bookings
+            belong to a separate service. Each source has a different
+            responsibility.
+          </p>
+          <div class="narrative-grid">
+            <div>
+              <h3>Data model</h3>
+              <p>
+                Movies, screenings and seats form the booking flow. JSON Server
+                stores reservations, purchases and seat availability per
+                screening.
+              </p>
+            </div>
+            <div>
+              <h3>Testing and verification</h3>
+              <p>
+                The README describes a manual review path from listings through
+                screening and seats to confirmation. No verified automated suite
+                is claimed.
+              </p>
+            </div>
+          </div>
+        </section>
+        <section class="case-section">
+          <h2>What this project demonstrates</h2>
+          <p>
+            The project shows service integration, selection state management
+            and persistence in a web experience.
+          </p>
+          <div class="project-status">
+            <h3>Status and access</h3>
+            <p>
+              Academic purchase flow: no real payment gateway. Running locally
+              requires TMDB and JSON Server configuration.
+            </p>
+          </div>
+        </section>
+        <div class="catalog-end">
+          <h2>Keep exploring</h2>
+          <div class="related-projects">
+            <a class="button secondary" href="proyecto-sica-en.html">SICA</a
+            ><a class="button secondary" href="proyecto-garden-en.html"
+              >Garden management</a
+            ><a class="button secondary" href="proyecto-education-en.html"
+              >Educational institution portal</a
+            >
+          </div>
+        </div>
+      </div>
+    </main>
+    <footer class="wrap">
+      <a class="brand" href="index-en.html">jp<span>.</span></a>
+      <p>Jaider Santiago Posso Mosquera</p>
+      <a href="index-en.html">Back to portfolio</a>
+    </footer>
+  </body>
+</html>

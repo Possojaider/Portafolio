@@ -1,0 +1,14 @@
+{
+  "name": "portafolio-jaider-posso",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Portafolio full stack de Jaider Santiago Posso Mosquera",
+  "type": "module",
+  "scripts": {
+    "start": "node scripts/serve.mjs",
+    "dev": "node scripts/serve.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
