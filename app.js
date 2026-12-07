@@ -1,3 +1,21 @@
+// Open the home page at the top instead of restoring an earlier scroll position.
+// Explicit section links, such as #contacto, keep their normal behavior.
+if (document.body.classList.contains("home-page") && !window.location.hash) {
+  if ("scrollRestoration" in window.history) {
+    window.history.scrollRestoration = "manual";
+  }
+
+  const showHomeFromTop = () => {
+    if (!window.location.hash) {
+      window.scrollTo({ top: 0, left: 0, behavior: "instant" });
+    }
+  };
+
+  showHomeFromTop();
+  window.addEventListener("pageshow", showHomeFromTop);
+  window.addEventListener("load", showHomeFromTop, { once: true });
+}
+
 const isEnglish = document.documentElement.lang === "en";
 const menu = document.querySelector(".menu"),
   nav = document.querySelector("nav");
