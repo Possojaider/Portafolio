@@ -1636,3 +1636,64 @@ dialog ul {
     font-size: 14px;
   }
 }
+
+/* Shared appearance control and light palette. */
+:root { color-scheme: dark; }
+:root[data-theme="light"] {
+  color-scheme: light;
+  --bg: #f4f7f5;
+  --panel: #ffffff;
+  --fg: #1a2b22;
+  --muted: #526159;
+  --green: #285f32;
+  --line: #c5d3c8;
+}
+header { gap: 20px; }
+.theme-toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  flex-shrink: 0;
+  min-height: 44px;
+  padding: 9px 12px;
+  border: 1px solid var(--line);
+  border-radius: 7px;
+  background: var(--panel);
+  color: var(--fg);
+  font-size: 13px;
+  white-space: nowrap;
+}
+.theme-toggle:hover { border-color: var(--green); }
+.theme-toggle svg { width: 18px; height: 18px; }
+[data-theme="light"] :is(.project,.portrait,.feature-list li,.gallery-thumbs button,dialog) {
+  background: var(--panel);
+  border-color: var(--line);
+}
+[data-theme="light"] :is(.about,.catalog-cta,.project-status) { background: #e8f0e9; }
+[data-theme="light"] .portrait { box-shadow: 0 24px 70px #18352312; }
+[data-theme="light"] :is(.primary,.skip) { color: #fff; }
+[data-theme="light"] :is(.secondary,.menu,.nav-contact,.skills > div,.tags span) { border-color: var(--line); }
+[data-theme="light"] :is(.tags span,.skills p,.case-lead,.walkthrough figcaption,.project-actions a) { color: var(--fg); }
+[data-theme="light"] :is(.private,.projects-note,.stack-line .wrap > span) { color: var(--muted); }
+[data-theme="light"] .architecture-flow li {
+  background: #e3eee4;
+  border-color: #a7c1ab;
+}
+[data-theme="light"] .filters button[aria-pressed="true"] { background: #e0ecdf; border-color: #7d9d7d; }
+[data-theme="light"] .code-example { background: #eaf1eb; color: #255533; }
+/* Preserve the contrast of project illustrations and original screenshots. */
+[data-theme="light"] .project-art { --green: #b5e98a; }
+@media (min-width: 761px) and (max-width: 1050px) {
+  header { gap: 14px; }
+  header nav { gap: 13px; }
+  header .nav-contact { padding-inline: 14px; }
+  .theme-toggle { padding-inline: 9px; }
+}
+@media (max-width: 760px) {
+  header { gap: 12px; }
+  header .brand { margin-right: auto; }
+  .theme-toggle { order: 1; }
+  header .menu { order: 2; min-height: 44px; }
+  [data-theme="light"] header nav { background: var(--panel); border-color: var(--line); }
+}

@@ -110,3 +110,36 @@ if ("IntersectionObserver" in window) {
     .querySelectorAll(".project,.about-grid,.skills>div")
     .forEach((el) => observer.observe(el));
 }
+
+// The appearance control stays outside the collapsible navigation on mobile.
+const themeToggle = document.createElement("button");
+themeToggle.type = "button";
+themeToggle.className = "theme-toggle";
+const sunIcon = '<circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/>';
+const moonIcon = '<path d="M20.5 13.2A8.6 8.6 0 0 1 10.8 3.5a8.6 8.6 0 1 0 9.7 9.7Z"/>';
+function updateThemeControl() {
+  const light = document.documentElement.dataset.theme === "light";
+  const label = isEnglish
+    ? (light ? "Dark mode" : "Light mode")
+    : (light ? "Modo oscuro" : "Modo claro");
+  themeToggle.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + (light ? moonIcon : sunIcon) + '</svg><span>' + label + '</span>';
+  themeToggle.setAttribute("aria-label", label);
+  themeToggle.title = label;
+  document.querySelector('meta[name="theme-color"]')?.setAttribute(
+    "content", light ? "#f4f7f5" : "#101513"
+  );
+}
+themeToggle.addEventListener("click", () => {
+  const theme = document.documentElement.dataset.theme === "light" ? "dark" : "light";
+  document.documentElement.dataset.theme = theme;
+  try { localStorage.setItem("portfolio-theme", theme); } catch { /* The toggle still works without persistence. */ }
+  updateThemeControl();
+});
+window.addEventListener("storage", (event) => {
+  if (event.key === "portfolio-theme") {
+    document.documentElement.dataset.theme = event.newValue === "light" ? "light" : "dark";
+    updateThemeControl();
+  }
+});
+updateThemeControl();
+document.querySelector("header")?.append(themeToggle);
